@@ -75,8 +75,8 @@ csv-pipeline/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/github/csv-etl-pipeline.git
-cd csv-etl-pipeline
+git clone https://github.com/hoangan-bonieeror/csv_database_pipeline.git
+cd csv_database_pipeline
 ```
 
 ### 2. Install dependencies
@@ -86,7 +86,7 @@ pip install -r requirements.txt
 
 ### 3. Configure environment
 ```bash
-cp .env.example .env
+cp ./env.example .env
 # Edit .env if using PostgreSQL; SQLite works out of the box
 ```
 
